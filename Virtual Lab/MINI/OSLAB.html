@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALGORITHM FOR FCFS</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+   <div class="image">
+     <img src="e3.jpg">
+        <div class="text"><h1> ALGORITHM  </h1></div>
+        <div class="algorithm-FCFS">
+       
+
+         <P>
+           <ol><li>Input the processes along with their burst time (bt).</li>
+           <li>Find waiting time (wt) for all processes.</li>
+           <li>As first process that comes need not to wait so 
+           waiting time for process 1 will be 0 i.e. wt[0] = 0.</li>
+           <li>Find waiting time for all other processes i.e. for
+           process i -> 
+           wt[i] = bt[i-1] + wt[i-1] .</li>
+           <li>Find turnaround time = waiting_time + burst_time </li>
+          <li>for all processes.</li>
+          <li>Find average waiting time = 
+                     total_waiting_time / no_of_processes.</li>
+          <li>Similarly, find average turnaround time = 
+                     total_turn_around_time / no_of_processes.</li></ol></P>
+
+        
+        <button class="btn" onclick=" "><a href="file:///C:/Users/Lenovo/Documents/Portfolio/MINI/SIMULATION/ganttcharts.html">Next</a></button>
+
+        <button class="btn1" onclick=" "><a href="ALGO.html">Back</a></button>
+
+    
+  </div>
+
+</body>
+</html>

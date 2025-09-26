@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+
+
+.main {
+  z-index: 1;
+  padding: 0px 0px;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+}
+
+
+
+.main > .image {
+  background-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.7)
+    ),
+    url("e.jpg");
+  height: 99vh;
+  width: 100%;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+.main > .image > div {
+  width: 100%;
+}
+
+
+
+.main > .image > .main-content {
+  font-family: "Work Sans", sans-serif;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 1px;
+  color: aliceblue;
+  padding: 100px;
+  display: flex;
+  text-indent: 5%;
+  justify-content: flex-start;
+  left: 20%;
+  
+  top: 200px;
+  position: inherit;
+ word-spacing: 5px;
+ text-align: justify;
+}
+
+.main > .image > .divider {
+  width: 2px;
+  background-color: rgba(214, 214, 214, 0.5);
+  height: 70%;
+}
+
+
+.main > .image > .btn1{
+  top: 10%;
+  position: absolute;
+  padding: 12px 37px;
+  left: 7%;
+  border-radius: 8px;
+  text-align: center;
+  font-family: "Times New Roman",serif;
+  font-size: 15px;
+  color: black;
+  font-weight: bold;
+  
+  background-color: #FFC0CB;
+ transform: translate(-50%,-50%);
+  -ms-tranform:translate(-50%,-50%);
+}
+
+.btn1:hover{
+  background-color: #99ffff;
+}
